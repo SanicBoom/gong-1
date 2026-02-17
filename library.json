@@ -1,0 +1,15 @@
+{
+  "name": "gong-1",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "2_f": "gong_2_f.wav",
+    "2_mp": "gong_2_mp.wav",
+    "f": "gong_f.wav",
+    "fff": "gong_fff.wav",
+    "mf": "gong_mf.wav",
+    "p": "gong_p.wav",
+    "scrape_mf": "gong_scrape_mf.wav"
+  }
+}
